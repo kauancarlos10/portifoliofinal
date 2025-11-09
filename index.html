@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Seu Nome</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12/lib/typed.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/inputmask@5.0.8/dist/inputmask.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Kauan carlos carneiro dos santos</div>
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1>Olá, eu sou <span id="typed-text"></span></h1>
+                <p>Desenvolvedor Full-Stack apaixonado por criar soluções inovadoras.</p>
+                <a href="#sobre" class="btn">Saiba Mais</a>
+            </div>
+            <div class="hero-image">
+                <img src="IMG_PORTIFOLIOTES.jpg" alt="Foto de Perfil" />
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre">
+            <h2>Sobre Mim</h2>
+            <p>Sou desenvolvedor de software apaixonado por criar soluções digitais que impactam positivamente a vida das pessoas e otimizam processos. Com experiência em linguagens, frameworks ou tecnologias principais, ex: JavaScript, hmtl e css, busco constantemente aprimorar minhas habilidades para entregar produtos eficientes, escaláveis e de alta qualidade.
+                Ao longo da minha trajetória, participei de projetos variados que vão desde websites responsivos até sistemas complexos de backend, sempre focando em boas práticas de desenvolvimento, performance e usabilidade. Acredito na importância do trabalho colaborativo e da comunicação clara para transformar ideias em códigos que funcionam.</p>
+        
+            </section>
+
+        <section id="habilidades" class="habilidades">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <img src="download.png" alt="HTML">
+                    <h3>HTML</h3>
+                    <p>Markup semântico e acessível.</p>
+                </div>
+                <div class="skill">
+                    <img src="donwload2.png" alt="CSS">
+                    <h3>CSS</h3>
+                    <p>Estilos responsivos e animações.</p>
+                </div>
+                <div class="skill">
+                    <img src="download3.png" alt="JavaScript">
+                    <h3>JavaScript</h3>
+                    <p>Interações dinâmicas e lógica.</p>
+                </div>
+                <div class="skill">
+                    <img src="download4.png" alt="HTML">
+                    <h3>HTML</h3>
+                    <p>Logica e creatividade.</p>
+            </div>
+        </section>
+
+        <section id="projetos" class="projetos">
+            <h2>Projetos</h2>
+            <div class="projects-grid">
+                <div class="project">
+                    <img src="bitmap.png" alt="Projeto 1">
+                    <h3>Projeto 1</h3>
+                    <p>site bit map.</p>
+                    <button class="btn-modal" data-project="1">Ver Detalhes</button>
+                </div>
+                <div class="project">
+                    <img src="balera.png" alt="Projeto 2">
+                    <h3>Projeto 2</h3>
+                    <p>site belara.</p>
+                    <button class="btn-modal" data-project="2">Ver Detalhes</button>
+                </div>
+             
+            </div>
+            <a href="https://github.com/kauancarlos10" target="_blank" class="btn">Ver no GitHub</a>
+        </section>
+
+        <section id="contato" class="contato">
+            <h2>Contato</h2>
+            <form id="contact-form">
+                <input type="text" id="nome" placeholder="Nome" required>
+                <input type="tel" id="telefone" placeholder="Telefone" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <textarea id="mensagem" placeholder="Mensagem" required></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contato: kauancarlos1029@gmail.com | (55) 3199278-6754</p>
+    </footer>
+
+    <div id="modal" class="modal" >
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-description"></p>
+        </div>
+    </div>
+-
+    <script src="script.js"></script>
+</body>
+</html>
